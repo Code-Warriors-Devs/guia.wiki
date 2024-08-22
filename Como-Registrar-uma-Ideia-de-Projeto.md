@@ -10,12 +10,6 @@
 
 Para registrar sua ideia de projeto é necessário fornecer as informações sobre ele através do formulário: [Google Forms](https://forms.gle/jfW3Uw5Jj5LFRsff6)
 
-# Recrutamento:
-
-O canal de recrutamento é destinado ao recrutamento de membros para os projetos que são desenvolvidos pela própria comunidade Code Wariors.
-
-Após o registro da ideia de projeto, o canal de `Recrutamento` no discord, estará liberado para o responsável do projeto realizar recrutamento dos membros da comunidade.
-
 # Validação do Projeto:
 
 O projeto é válido se cumprir:
@@ -26,3 +20,9 @@ O projeto é válido se cumprir:
 4. Possuir pelo menos 2 membros de desenvolvimento na equipe;
 5. Todos os membros possuem disponibilidade de horário para o projeto;
 6. Os membros não podem estar em mais de 2 projetos simultâneos;
+
+# Recrutamento:
+
+O canal de recrutamento é destinado ao recrutamento de membros para os projetos que são desenvolvidos pela própria comunidade Code Wariors.
+
+Após o registro da ideia de projeto, o canal de `Recrutamento` no discord, estará liberado para o responsável do projeto realizar recrutamento dos membros da comunidade.
