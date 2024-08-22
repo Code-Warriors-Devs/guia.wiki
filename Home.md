@@ -7,7 +7,7 @@ Este wiki apresenta algumas respostas para perguntas frequentes sobre como funci
 ## Tópicos:
 
 ### - [Como registrar uma ideia de projeto?](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto)
-- Como participar de um projeto?
+### - [Como participar de um projeto?](https://github.com/Code-Wariors/projects/wiki/Como-participar-de-um-projeto%3F)
 - Como recrutar membros para um projeto?
 - Como ter um projeto de sucesso?
 - Progresso nos projetos
