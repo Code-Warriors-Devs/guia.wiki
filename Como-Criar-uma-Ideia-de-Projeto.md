@@ -1,3 +1,5 @@
+
+
 # Regras dos Projetos:
 
 1. Todos os repositórios do projeto no GitHub devem possuir uma licença open source;
