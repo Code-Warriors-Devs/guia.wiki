@@ -16,8 +16,8 @@ Neste canal, existe um post fixado como exemplo , que demonstra como a atualiza�
 
 Quando um projeto não envia atualizações no formato de Weekly, entendemos que:
 
-- **Mais de 7 dias sem atualização**: Os membros da Staff com o cargo `@ADM` podem procurar o Founder e/ou membros do projeto para entender a situação, exceto nos casos em que, na atualização anterior, tenha sido avisado sobre a ausência.
-- **Mais de 14 dias sem atualização**: Se a última atualização ocorreu há mais de 14 dias e não houve retorno do Founder e/ou membros, o status do projeto será alterado para desativado, e uma mensagem sinalizando isso será enviada no canal de Weekly.
+- **Mais de 7 dias sem atualização**: Os membros da Staff com o cargo `@ADM` podem procurar o Responsável e/ou membros do projeto para entender a situação, exceto nos casos em que, na atualização anterior, tenha sido avisado sobre a ausência.
+- **Mais de 14 dias sem atualização**: Se a última atualização ocorreu há mais de 14 dias e não houve retorno do Responsável e/ou membros, o status do projeto será alterado para desativado, e uma mensagem sinalizando isso será enviada no canal de Weekly.
 
 Se o projeto for desativado, o cargo e os canais criados para ele serão mantidos, mas com acesso limitado. Nesse cenário:
 
