@@ -1,0 +1,14 @@
+<img src="https://github.com/user-attachments/assets/4f401a1e-90e6-4676-bb3d-f6e60e30c18d" width="100%">
+
+# Guia para Novos Projetos
+
+Este wiki apresenta algumas respostas para perguntas frequentes sobre como funcionam os projetos dentro da comunidade.
+
+## Tópicos:
+
+- Como criar uma ideia de projeto?
+- O que é um Product Manager / Scrum Master?
+- Como participar de um projeto?
+- Como recrutar membros para um projeto?
+- Como ter um projeto de sucesso?
+- Progresso nos projetos
