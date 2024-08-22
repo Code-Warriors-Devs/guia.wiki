@@ -6,7 +6,7 @@ Este wiki apresenta algumas respostas para perguntas frequentes sobre como funci
 
 ## Tópicos:
 
-- Como criar uma ideia de projeto?
+- Como registrar uma ideia de projeto?
 - O que é um Product Manager / Scrum Master?
 - Como participar de um projeto?
 - Como recrutar membros para um projeto?
