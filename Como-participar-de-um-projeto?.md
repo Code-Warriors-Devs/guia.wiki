@@ -10,5 +10,5 @@ Você também pode falar com os responsáveis dos projetos ativos no privado. Ve
 
 ## 3) Crie seu Projeto
 
-Não tenha medo de compartilhar ideias com a gente. 
+Não tenha medo de compartilhar ideias com a gente. [Crie um Projeto](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto).
 Tome uma iniciativa, não é necessário ter experiência, nós vamos te ajudar :) 
