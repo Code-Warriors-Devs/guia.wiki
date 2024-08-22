@@ -14,7 +14,7 @@ Para registrar sua ideia de projeto é necessário fornecer as informações sob
 
 O projeto é válido se cumprir:
 
-1. Todas as [regras do projeto](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto#regras-dos-projetos);
+1. Todas as [regras dos projetos](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto#regras-dos-projetos);
 2. Possuir pelo menos 2 responsáveis (Product Managers) pelo projeto na equipe;
 3. Possuir pelo menos 2 membros de UX / UI na equipe;
 4. Possuir pelo menos 2 membros de desenvolvimento na equipe;
