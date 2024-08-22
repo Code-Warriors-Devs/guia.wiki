@@ -1,8 +1,8 @@
-<img src="https://github.com/user-attachments/assets/4f401a1e-90e6-4676-bb3d-f6e60e30c18d" width="100%">
+<img src="https://github.com/user-attachments/assets/186eb842-c073-4e33-ad58-2eed7c176552" width="100%">
 
 # Progresso dos Projetos
 
-Para que o **Code Wariors** possa acompanhar o progresso dos projetos, seguimos o modelo de **Weekly**.
+Para que o **Code Warriors** possa acompanhar o progresso dos projetos, seguimos o modelo de **Weekly**.
 
 Nesse modelo, todos os projetos devem enviar uma atualização semanal do progresso no post do projeto criado em `progresso-projetos-ativos` no Discord do **Code Wariors**. 
 
@@ -16,10 +16,10 @@ Neste canal, existe um post fixado como exemplo , que demonstra como a atualiza�
 
 Quando um projeto não envia atualizações no formato de Weekly, entendemos que:
 
-- **Mais de 7 dias sem atualização**: Os membros da Staff com o cargo `@ADM` podem procurar o Responsável e/ou membros do projeto para entender a situação, exceto nos casos em que, na atualização anterior, tenha sido avisado sobre a ausência.
+- **Mais de 7 dias sem atualização**: Os membros da Staff com o cargo `@ADM` podem procurar o Líder e/ou membros do projeto para entender a situação, exceto nos casos em que, na atualização anterior, tenha sido avisado sobre a ausência.
 - **Mais de 14 dias sem atualização**: Se a última atualização ocorreu há mais de 14 dias e não houve retorno do Responsável e/ou membros, o status do projeto será alterado para desativado, e uma mensagem sinalizando isso será enviada no canal de Weekly.
 
 Se o projeto for desativado, o cargo e os canais criados para ele serão mantidos, mas com acesso limitado. Nesse cenário:
 
 - **Reativação do Projeto**: Para reativar o projeto, é necessário entrar em contato com um `@ADM` em até 14 dias após o aviso ser deixado no canal de Weekly.
-- **Exclusão do Projeto**: Caso um projeto desativado não entre em contato dentro desse prazo, prosseguiremos com a exclusão do projeto do **Code Wariors**, encerrando assim o vínculo entre as partes.
+- **Exclusão do Projeto**: Caso um projeto desativado não entre em contato dentro desse prazo, prosseguiremos com a exclusão do projeto do **Code Warriors**, encerrando assim o vínculo entre as partes.
