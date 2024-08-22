@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/4f401a1e-90e6-4676-bb3d-f6e60e30c18d" width="100%">
+<img src="https://github.com/user-attachments/assets/186eb842-c073-4e33-ad58-2eed7c176552" width="100%">
 
 ## 1) Através do Canal Recrutamento
 
@@ -6,7 +6,7 @@ Fique de olho no canal `Recrutamento` do discord e verifique os projetos que est
 
 ## 2) Abordando os Responsáveis dos Projetos
 
-Você também pode falar com os responsáveis dos projetos ativos no privado. Verifique a lista de projetos ativos com os contatos dos responsáveis e negocie sua participação no projeto.
+Você também pode falar com os líderes de projetos ativos no privado. Verifique a lista de projetos ativos com os contatos dos líderes e negocie sua participação no projeto.
 
 ## 3) Crie seu Projeto
 
