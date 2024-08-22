@@ -7,7 +7,6 @@ Este wiki apresenta algumas respostas para perguntas frequentes sobre como funci
 ## Tópicos:
 
 ### - [Como registrar uma ideia de projeto?](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto)
-- O que é um Product Manager / Scrum Master?
 - Como participar de um projeto?
 - Como recrutar membros para um projeto?
 - Como ter um projeto de sucesso?
