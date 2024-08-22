@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/4f401a1e-90e6-4676-bb3d-f6e60e30c18d" width="100%">
+<img src="https://github.com/user-attachments/assets/186eb842-c073-4e33-ad58-2eed7c176552" width="100%">
 
 # Regras dos Projetos:
 
