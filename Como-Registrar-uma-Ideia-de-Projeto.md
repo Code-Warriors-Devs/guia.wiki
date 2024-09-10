@@ -25,8 +25,6 @@ O projeto é válido se cumprir:
 5. Todos os membros possuem disponibilidade de horário para o projeto;
 6. Os membros não podem estar em mais de 2 projetos simultâneos;
 
-# Recrutamento:
+# Recrutamento e Projetos Ativos:
 
-O canal de recrutamento é destinado ao recrutamento de membros para os projetos que são desenvolvidos pela própria comunidade Code Wariors.
-
-Após o registro da ideia de projeto, o canal de `〘📢〙recrutar` no discord, estará liberado para o líder do projeto realizar recrutamento dos membros da comunidade.
+Os canais de `〘⚙〙𝐏𝐫𝐨𝐠𝐫𝐞𝐬𝐬𝐨-𝐩𝐫𝐨𝐣𝐞𝐭𝐨𝐬-𝐚𝐭𝐢𝐯𝐨𝐬` e `〘📢〙recrutar` são destinados apenas aos líderes de projetos ativos e têm o objetivo de postar atualizações dos projetos como: Saida e Entrada de novos membros do time, tópicos e desafios enfrentados nas reuniões de alinhamento e recrutamento de novos desenvolvedores.
