@@ -7,4 +7,3 @@ Aqui você irá entender um pouco melhor sobre como funciona o servidor em si.
 - [Regras](https://github.com/Code-Wariors/guia/wiki/Regras)
 - [Cargos]()
 - [Canais]()
-- []
