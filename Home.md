@@ -5,5 +5,5 @@
 Neste guia tentaremos responder às perguntas referentes ao nosso discord, como funcionam os projetos voluntários e os eventos da comunidade.
 
 - Comunidade no Discord 
-- Projetos Voluntários
+- [Projetos Voluntários](https://github.com/Code-Wariors/guia/wiki/Projetos-Voluntários)
 - Eventos
