@@ -2,7 +2,7 @@
 
 ## 1) Através do Canal Recrutamento
 
-Fique de olho no canal `〘📢〙recrutar` do discord e verifique os projetos que estão ativos na comunidade e se candidate ao cargo que tem maior afinidade.
+Fique de olho no canal `📢・recrutar` do discord e verifique os projetos que estão ativos na comunidade e se candidate ao cargo que tem maior afinidade.
 
 ## 2) Abordando os Responsáveis dos Projetos
 
