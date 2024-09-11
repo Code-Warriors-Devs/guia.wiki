@@ -9,4 +9,4 @@ Você pode utilizar o modelo fixado do fórum para recrutamento no servidor do d
 
 Você pode divulgar através das redes sociais como Linkedin e mencionar a comunidade do [Code Wariors](https://www.linkedin.com/company/codewarriorsdevs/) para ajudarmos no engajamento.
 
-🛑 Lembre-se: para ter a permissão para postar no canal de `〘📢〙recrutar`, é necessário ter seu projeto registrado e ser um líder de projeto.
+🛑 Lembre-se: para ter a permissão para postar no canal de `📢・recrutar`, é necessário ter seu projeto registrado e ser um líder de projeto.
