@@ -4,7 +4,7 @@
 
 Para que o **Code Warriors** possa acompanhar o progresso dos projetos, seguimos o modelo de **Weekly**.
 
-Nesse modelo, todos os projetos devem enviar uma atualização semanal do progresso no post do projeto criado em `〘⚙〙𝐏𝐫𝐨𝐠𝐫𝐞𝐬𝐬𝐨-𝐩𝐫𝐨𝐣𝐞𝐭𝐨𝐬-𝐚𝐭𝐢𝐯𝐨𝐬` no Discord do **Code Wariors**. 
+Nesse modelo, todos os projetos devem enviar uma atualização semanal do progresso no post do projeto criado em `🚀・projetos-ativos` no Discord do **Code Wariors**. 
 
 Neste canal, existe um post fixado como exemplo , que demonstra como a atualização deve ser enviada. Em resumo, a atualização deve conter:
 
