@@ -2,7 +2,7 @@
 
 # Ideias de Projeto:
 
-As ideias de projeto podem ser postadas por qualquer membro da comunidade no canal `〘💡〙𝐈𝐝𝐞𝐢𝐚𝐬-𝐝𝐞-𝐩𝐫𝐨𝐣𝐞𝐭𝐨𝐬`, neste canal todos podem ver e discutir as ideias para reunir apoiadores que estejam dispostos a contribuir com a idealização e desenvolvimento do projeto (de forma voluntária). Após a discussão e reunião de um time para desenvolver, o time deve escolher um representante e [registrar a ideia de projeto](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto/_edit#como-registrar-minha-ideia). 
+As ideias de projeto podem ser postadas por qualquer membro da comunidade no canal `💡・ideias-de-projeto`, neste canal todos podem ver e discutir as ideias para reunir apoiadores que estejam dispostos a contribuir com a idealização e desenvolvimento do projeto (de forma voluntária). Após a discussão e reunião de um time para desenvolver, o time deve escolher um representante e [registrar a ideia de projeto](https://github.com/Code-Wariors/projects/wiki/Como-Registrar-uma-Ideia-de-Projeto/_edit#como-registrar-minha-ideia). 
 
 # Como Registrar Minha Ideia:
 
@@ -27,4 +27,4 @@ O projeto é válido se cumprir:
 
 # Recrutamento e Projetos Ativos:
 
-Os canais de `〘⚙〙𝐏𝐫𝐨𝐠𝐫𝐞𝐬𝐬𝐨-𝐩𝐫𝐨𝐣𝐞𝐭𝐨𝐬-𝐚𝐭𝐢𝐯𝐨𝐬` e `〘📢〙recrutar` são destinados apenas aos líderes de projetos ativos e têm o objetivo de postar atualizações dos projetos como: Saida e Entrada de novos membros do time, tópicos e desafios enfrentados nas reuniões de alinhamento e recrutamento de novos desenvolvedores.
+Os canais de `🚀・projetos-ativos` e `📢・recrutar` são destinados apenas aos líderes de projetos ativos e têm o objetivo de postar atualizações dos projetos como: Saida e Entrada de novos membros do time, tópicos e desafios enfrentados nas reuniões de alinhamento e recrutamento de novos desenvolvedores.
