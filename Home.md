@@ -6,4 +6,4 @@ Neste guia tentaremos responder às perguntas referentes ao nosso discord, como 
 
 - Comunidade no Discord 
 - [Projetos Voluntários](https://github.com/Code-Wariors/guia/wiki/Projetos-Voluntários)
-- Eventos
+- [Eventos](https://github.com/Code-Wariors/guia/wiki/Eventos)
