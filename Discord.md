@@ -4,6 +4,6 @@
 
 Aqui você irá entender um pouco melhor sobre como funciona o servidor em si.
 
-- [Regras](https://github.com/Code-Wariors/guia/wiki/Regras)
-- [Cargos](https://github.com/Code-Wariors/guia/wiki/Cargos)
-- [Canais](https://github.com/Code-Wariors/guia/wiki/Canais)
+- [Regras](https://github.com/Code-Warriors-Devs/guia/wiki/Regras)
+- [Cargos](https://github.com/Code-Warriors-Devs/guia/wiki/Cargos)
+- [Canais](https://github.com/Code-Warriors-Devs/guia/wiki/Canais)
