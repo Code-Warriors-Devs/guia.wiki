@@ -1,4 +1,4 @@
-- [Home](https://github.com/Code-Warriors-Devs/guia/wiki)
-- [Discord](https://github.com/Code-Warriors-Devs/guia/wiki/Discord)
-- [Projetos Voluntários](https://github.com/Code-Warriors-Devs/guia/wiki/Projetos-Voluntários)
-- [Eventos](https://github.com/Code-Warriors-Devs/guia/wiki/Eventos)
+- [Home](https://github.com/codewarriorsdevs/guia/wiki)
+- [Discord](https://github.com/codewarriorsdevs/guia/wiki/Discord)
+- [Projetos Voluntários](https://github.com/codewarriorsdevs/guia/wiki/Projetos-Voluntários)
+- [Eventos](https://github.com/codewarriorsdevs/guia/wiki/Eventos)
