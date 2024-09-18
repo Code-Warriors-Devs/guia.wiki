@@ -4,6 +4,6 @@
 
 Neste guia tentaremos responder às perguntas referentes ao nosso discord, como funcionam os projetos voluntários e os eventos da comunidade.
 
-- [Discord](https://github.com/Code-Warriors-Devs/guia/wiki/Discord)
-- [Projetos Voluntários](https://github.com/Code-Warriors-Devs/guia/wiki/Projetos-Voluntários)
-- [Eventos](https://github.com/Code-Warriors-Devs/guia/wiki/Eventos)
+- [Discord](https://github.com/codewarriorsdevs/guia/wiki/Discord)
+- [Projetos Voluntários](https://github.com/codewarriorsdevs/guia/wiki/Projetos-Voluntários)
+- [Eventos](https://github.com/codewarriorsdevs/guia/wiki/Eventos)
